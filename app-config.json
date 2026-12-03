@@ -8,7 +8,7 @@
   "backends": [
     "https://raw.githubusercontent.com"
   ],
-  "worker": "https://edge.hamyra.xyz",
+  "worker": "https://raw.githubusercontent.com",
   "workers": [
     "https://edge.hamyra.xyz"
   ],
