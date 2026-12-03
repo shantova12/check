@@ -1,0 +1,1253 @@
+{
+  "version": 16,
+  "updated_at": "2026-12-03T12:30:00.000Z",
+  "channel_count": 103,
+  "channels": [
+    {
+      "id": "team-rxs-1",
+      "name": "Team RXS",
+      "streamUrl": "https://raw.githubusercontent.com/TeraBap247/Personal/refs/heads/main/teamrxs.ts",
+      "logoUrl": "https://raw.githubusercontent.com/TeraBap247/Personal/refs/heads/main/logo.jpg",
+      "category": "Play list By Team RXS-Join Tg @teamrxs",
+      "country": "BD"
+    },
+    {
+      "id": "btv-national-hd-1",
+      "name": "BTV NATIONAL HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/1.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/btv-world.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "btv-chattagram-3",
+      "name": "BTV CHATTAGRAM",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/3.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/btv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "atn-bangla-hd-4",
+      "name": "ATN BANGLA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/4.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/atn-bangla.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "channel-i-hd-5",
+      "name": "CHANNEL I HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/5.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/channel-i.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "ekushey-tv-hd-6",
+      "name": "EKUSHEY TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/6.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ekushey-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "ntv-7",
+      "name": "NTV",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/7.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ntv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "rtv-hd-8",
+      "name": "RTV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/8.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/rtv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "ekhon-tv-hd-17",
+      "name": "EKHON TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/17.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ekhon-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "satv-hd-18",
+      "name": "SATV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/18.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sa-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "bangla-vision-19",
+      "name": "BANGLA VISION",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/19.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/bangla-vision.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "desh-tv-20",
+      "name": "DESH TV",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/20.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/desh-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "mytv-hd-21",
+      "name": "MYTV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/21.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/my-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "boishakhi-tv-hd-22",
+      "name": "BOISHAKHI TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/22.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/boishakhi-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "gazi-tv-hd-23",
+      "name": "GAZI TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/23.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/gazi-tv-hd.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "asian-tv-hd-24",
+      "name": "ASIAN TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/24.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/asian-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "deepto-tv-hd-25",
+      "name": "DEEPTO TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/25.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/deepto-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "maasranga-tv-hd-26",
+      "name": "MAASRANGA TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/26.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/maasranga-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "mohona-tv-hd-27",
+      "name": "MOHONA TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/27.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/mohona-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "bangla-tv-hd-28",
+      "name": "BANGLA TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/28.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/bangla-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "nagorik-tv-hd-29",
+      "name": "NAGORIK TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/29.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7BdOQV9iGQc17hmvzCpPo2sNyng_Wt1tipfqpfHVX6F9SwmHRBS79Ekg&s=10",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "duronto-tv-hd-30",
+      "name": "DURONTO TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/30.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/duronto-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "ananda-tv-31",
+      "name": "ANANDA TV",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/31.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ananda-tv.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "channel-9-hd-32",
+      "name": "CHANNEL 9 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/32.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/channel-9.png",
+      "category": "Bangladeshi Channel",
+      "country": "BD"
+    },
+    {
+      "id": "btv-news-hd-2",
+      "name": "BTV NEWS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/2.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/btv-news.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "atn-news-9",
+      "name": "ATN NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/9.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/atn-news.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "somoy-tv-hd-10",
+      "name": "SOMOY TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/10.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/somoy-news-tv.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "jamuna-tv-11",
+      "name": "JAMUNA TV",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/11.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/jamuna-tv.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "independent-tv-12",
+      "name": "INDEPENDENT TV",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/12.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/independent-tv.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "channel-24-hd-13",
+      "name": "CHANNEL 24 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/13.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/channel-24.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "dbc-news-hd-14",
+      "name": "DBC NEWS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/14.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/dbc-news.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "news24-hd-15",
+      "name": "NEWS24 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/15.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/news-24.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "ekattor-tv-hd-16",
+      "name": "EKATTOR TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/16.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ekattor-tv.png",
+      "category": "News Channel",
+      "country": "BD"
+    },
+    {
+      "id": "24-gantha-news-94",
+      "name": "24 GANTHA NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/94.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/zee-24-ghanta.png",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "r-bangla-news-95",
+      "name": "R.BANGLA NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/95.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTEwOgcmhqmPRJahDVul67ITaw0RFd8DvuAquYfARTm-sY-gx9MijGO9U&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "zee-news-96",
+      "name": "ZEE NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/96.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdQKay4OznsrNsA77ULtPkS6Qgj1OWdholQrspKmH1UQ&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "abp-news-97",
+      "name": "ABP NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/97.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0VpxiSF3eRgyj36-QX6z5IQZRWxjc0UaSyyxWlMdO5SibIAlYQLz1IKEa&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "aaj-tak-hd-98",
+      "name": "AAJ TAK HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/98.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZA-QRHLqh6zPL7WmdzspvJkn_FbZsZsQtasuqsdPa6M-NS50hZPCXphBU&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "geo-news-99",
+      "name": "GEO NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/99.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStTm3A_MXGGPcTaOdk08zyN9hMShaxO2uL8Hw9Nbb5Og&s=10",
+      "category": "News Channel",
+      "country": "PK"
+    },
+    {
+      "id": "ary-news-asia-100",
+      "name": "ARY NEWS ASIA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/100.ts",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Arynews.jpg",
+      "category": "News Channel",
+      "country": "PK"
+    },
+    {
+      "id": "samaa-news-101",
+      "name": "SAMAA NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/101.ts",
+      "logoUrl": "https://d34080pnh6e62j.cloudfront.net/images/channels/new_thumbs/1633512222056d2-65d9a-saama-tv-low.jpg",
+      "category": "News Channel",
+      "country": "PK"
+    },
+    {
+      "id": "al-jazeera-news-102",
+      "name": "AL JAZEERA NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/102.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/al-jazeera.png",
+      "category": "News Channel",
+      "country": "INT"
+    },
+    {
+      "id": "bbc-world-103",
+      "name": "BBC WORLD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/103.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/bbc-news.png",
+      "category": "News Channel",
+      "country": "INT"
+    },
+    {
+      "id": "cnn-international-104",
+      "name": "CNN INTERNATIONAL",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/104.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/cnn.png",
+      "category": "News Channel",
+      "country": "INT"
+    },
+    {
+      "id": "cgtn-news-105",
+      "name": "CGTN NEWS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/105.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0rzhtZyaXJkbhAzLW6nJS4PXUWqGZSj7xqKLwwaXcdA&s=10",
+      "category": "News Channel",
+      "country": "INT"
+    },
+    {
+      "id": "dw-news-eng-106",
+      "name": "DW NEWS ENG",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/106.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/dw-news.png",
+      "category": "News Channel",
+      "country": "INT"
+    },
+    {
+      "id": "ndtv-24-7-107",
+      "name": "NDTV 24/7",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/107.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYuGtHhbmQWgYtsipVHKnVqBPZZt11C3Q3CWTk4NELng&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "ndtv-india-108",
+      "name": "NDTV INDIA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/108.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC4VrAkK1to0MTL2B-YrHdcSTZACQvI0beLb5uYsVWfQ&s=10",
+      "category": "News Channel",
+      "country": "IN"
+    },
+    {
+      "id": "star-jolsha-hd-33",
+      "name": "STAR JOLSHA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/33.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-jalsha-hd-uk.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "zee-bangla-hd-34",
+      "name": "ZEE BANGLA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/34.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/zee-bangla-hd.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "colors-bangla-hd-35",
+      "name": "COLORS BANGLA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/35.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/colors-bangla.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "sun-bangla-hd-36",
+      "name": "SUN BANGLA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/36.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sun-bangla.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "jalsha-movies-hd-37",
+      "name": "JALSHA MOVIES HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/37.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/jalsha-movies-hd.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "sony-atth-38",
+      "name": "SONY ATTH",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/38.ts",
+      "logoUrl": "https://sonypicturesnetworks.com/images/logos/SONY%20AATH.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "zee-bangla-sonar-39",
+      "name": "ZEE BANGLA SONAR",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/39.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8YlJcQHUBQ02RBcZuCpZ52XLA6NNe9Q8sRviSowgSCA&s=10",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "enter-10-bangla-40",
+      "name": "ENTER 10 BANGLA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/40.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/enterr10-bangla.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "khushboo-41",
+      "name": "KHUSHBOO",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/41.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/khushboo-bangla.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "akash-bangla-42",
+      "name": "AKASH BANGLA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/42.ts",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/bn/8/80/%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6_%E0%A7%AE_%E0%A6%9F%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%B6%E0%A6%A8_%E0%A6%9A%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0_%E0%A6%B2%E0%A7%8B%E0%A6%97%E0%A7%8B.jpeg",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "star-plus-hd-43",
+      "name": "STAR PLUS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/43.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-plus.png",
+      "category": "Indian Popular",
+      "country": "IN"
+    },
+    {
+      "id": "sony-hd-44",
+      "name": "SONY HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/44.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sony-hd-set-hd.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "zee-tv-hd-45",
+      "name": "ZEE TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/45.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/zee-tv-hd.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "colors-hd-46",
+      "name": "COLORS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/46.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/colors-hd.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "sub-tv-hd-47",
+      "name": "SUB TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/47.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sony-sab.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "star-bharat-hd-48",
+      "name": "STAR BHARAT HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/48.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-bharat.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "and-tv-hd-49",
+      "name": "&TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/49.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/and-tv-hd.png",
+      "category": "Hindi Channel",
+      "country": "IN"
+    },
+    {
+      "id": "ary-digital-hd-50",
+      "name": "ARY DIGITAL HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/50.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXFc8F75nJ7-BahSspim5j0Lv8Hkso0K1kCo3X9b2Yrg&s=10",
+      "category": "Hindi Channel",
+      "country": "PK"
+    },
+    {
+      "id": "hum-tv-hd-51",
+      "name": "HUM TV HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/51.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/hum-tv.png",
+      "category": "Hindi Channel",
+      "country": "PK"
+    },
+    {
+      "id": "star-gold-hd-52",
+      "name": "STAR GOLD HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/52.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-gold.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "zee-cinema-hd-53",
+      "name": "ZEE CINEMA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/53.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/zee-cinema-hd-veqq3heoalzv.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "and-picture-hd-54",
+      "name": "& PICTURE HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/54.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/and-pictures-hd.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "sony-max-hd-55",
+      "name": "SONY MAX HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/55.ts",
+      "logoUrl": "https://sonypicturesnetworks.com/images/logos/Sony_MAX-HD_WHITE.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "colors-cineplex-hd-56",
+      "name": "COLORS CINEPLEX HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/56.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/colors-cineplex-hd.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "star-gold-2-hd-57",
+      "name": "STAR GOLD 2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/57.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvEDGpskqoqgC6OJqg9Sgev8EWz5_i7bCwvaI1At9NTg&s=10",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "star-gold-sel-hd-58",
+      "name": "STAR GOLD SEL HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/58.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-gold-select.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "b4u-movies-85",
+      "name": "B4U MOVIES",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/85.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/b4u-movies.png",
+      "category": "Hindi Movie",
+      "country": "IN"
+    },
+    {
+      "id": "t-sports-hd-59",
+      "name": "T SPORTS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/59.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/t-sports.webp",
+      "category": "Sports",
+      "country": "BD"
+    },
+    {
+      "id": "t-sports-ful-hd-60",
+      "name": "T SPORTS FUL HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/60.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/t-sports.webp",
+      "category": "Sports",
+      "country": "BD"
+    },
+    {
+      "id": "sony-ten-1-hd-61",
+      "name": "SONY TEN 1 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/61.ts",
+      "logoUrl": "https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen1_HD_Logo_CLR.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "sony-ten-2-hd-62",
+      "name": "SONY TEN 2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/62.ts",
+      "logoUrl": "https://sonypicturesnetworks.com/images/logos/SONY_SportsTen2_HD_Logo_CLR.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "sony-ten-3-hd-63",
+      "name": "SONY TEN 3 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/63.ts",
+      "logoUrl": "https://sonypicturesnetworks.com/images/logos/SONY_SportsTen3_HD_Logo_CLR.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "sony-ten-5-hd-64",
+      "name": "SONY TEN 5 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/64.ts",
+      "logoUrl": "https://www.sonypicturesnetworks.com/images/logos/SONY_SportsTen5_HD_Logo_CLR.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-1-hd-65",
+      "name": "STAR SPORTS 1 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/65.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-sports-1-hd.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-2-hd-66",
+      "name": "STAR SPORTS 2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/66.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-sports-2-hd.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-hindi-2-hd-67",
+      "name": "STAR SPORTS HINDI 2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/67.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmAgWP-cLKV02YF9kIoFv9kzOYtJLA6SXymsdDJelrkw&s=10",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-sl1-hd-68",
+      "name": "STAR SPORTS SL1 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/68.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbWFe8zl4YWW63MlV2s6R7Bf5wAhB4vcvMWM7NbO0_Qg&s=10",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-sl2-hd-69",
+      "name": "STAR SPORTS SL2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/69.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuT1QngUO5WV7WGYaTA573NjpzDZ0GYw1tzVlh6g0ZnQ&s=10",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "star-sports-3-70",
+      "name": "STAR SPORTS 3",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/70.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTosw9oxIvf9pPUASScnEpQ7qp_KggcWiBnRJvawoHimQ&s=10",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "eurosports-hd-71",
+      "name": "EUROSPORTS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/71.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/eurosport.png",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "ptv-sports-hd-72",
+      "name": "PTV SPORTS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/72.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ptv-sports.png",
+      "category": "Sports",
+      "country": "PK"
+    },
+    {
+      "id": "a-sports-hd-73",
+      "name": "A SPORTS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/73.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/a-sports.png",
+      "category": "Sports",
+      "country": "PK"
+    },
+    {
+      "id": "geo-super-sports-74",
+      "name": "GEO SUPER SPORTS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/74.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOaOFQ9LK-utLw_6kFswLmoLgBbKVc-zW-VIlzHdQ8Kg&s=10",
+      "category": "Sports",
+      "country": "PK"
+    },
+    {
+      "id": "tnt-sports-1-hd-75",
+      "name": "TNT SPORTS 1 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/75.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiv-vP9oxDjDxvt4wOaXhlcFHwwbtU7xkaec03D_PwImiWwtoM5dCOS0&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "tnt-sports-2-hd-76",
+      "name": "TNT SPORTS 2 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/76.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiv-vP9oxDjDxvt4wOaXhlcFHwwbtU7xkaec03D_PwImiWwtoM5dCOS0&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "tnt-sports-3-hd-77",
+      "name": "TNT SPORTS 3 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/77.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiv-vP9oxDjDxvt4wOaXhlcFHwwbtU7xkaec03D_PwImiWwtoM5dCOS0&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "tnt-sports-4-hd-78",
+      "name": "TNT SPORTS 4 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/78.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWiv-vP9oxDjDxvt4wOaXhlcFHwwbtU7xkaec03D_PwImiWwtoM5dCOS0&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "lotus-79",
+      "name": "LOTUS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/79.ts",
+      "logoUrl": "",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "super-sports-live-hd-80",
+      "name": "SUPER SPORTS LIVE HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/80.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWRsuACt3nxof2CLs0uwwBFwTP7tUlyDHsLQIoZ5O-HQ&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "bein-sports-1-hd-eng-81",
+      "name": "BEIN SPORTS 1 HD ENG",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/81.ts",
+      "logoUrl": "https://raw.githubusercontent.com/pigzillaaaaa/iptv-scraper/refs/heads/main/logos/bein-sports-mena-english-1.png",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "bein-sports-2-hd-eng-82",
+      "name": "BEIN  SPORTS 2 HD ENG",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/82.ts",
+      "logoUrl": "https://raw.githubusercontent.com/pigzillaaaaa/iptv-scraper/refs/heads/main/logos/bein-sports-mena-english-2.png",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "bein-sports-hd-usa-83",
+      "name": "BEIN SPORTS HD USA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/83.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOvnklSz58uf7JLj9hdXwYuZvcEGZVBVnHpmhBGbihZw&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "sky-premier-league-hd-84",
+      "name": "SKY PREMIER LEAGUE HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/84.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrTBUuJNcH3xBDQl4KRGzpsf_ygQYdQAkT2SG0ztOaQg&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "sky-sports-golf-hd-86",
+      "name": "SKY SPORTS GOLF HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/86.ts",
+      "logoUrl": "https://yt3.googleusercontent.com/M6IEcf2PDL9jTofwSW41WCqRkf8y1Th3rj5BdUwVHmKI2jEJWfSP0lOiC97KBvd60fgJOzfb=s900-c-k-c0x00ffffff-no-rj",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "nbc-golf-hd-87",
+      "name": "NBC GOLF HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/87.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoxX4fZZdzTWGhEDcrT55Dl_Z-5DQet3216rfLwdnNfQ&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "fox-sports-501-hd-88",
+      "name": "FOX SPORTS 501 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/88.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjSRtFIU5-Y1UI1nfntcl_uMb87KCJXtVCwleIeCsY_g&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "willow-cricket-hd-89",
+      "name": "WILLOW CRICKET HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/89.ts",
+      "logoUrl": "https://d35qfqdd1hb7yd.cloudfront.net/assets/images/logos/apps/transparent/padded/willow2.png",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "willow-cricket-xtra-hd-90",
+      "name": "WILLOW CRICKET XTRA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/90.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9r35inVzhAkD3xle7WDrYJmEfR27WBR1d6BQc8EL55A&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "sky-sports-cricket-hd-91",
+      "name": "SKY SPORTS CRICKET HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/91.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnVELh-OgNPDU3Kqv9a2Lwzi78-Qp7MgtiLh2NdV4zNXYJsNttghdfpWI&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "super-cricket-hd-92",
+      "name": "SUPER CRICKET HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/92.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSthl6y90DORM-AeHXNzQfH6Or3OD4AC97cXoiFNvhWjaULJRIjQNalFriB&s=10",
+      "category": "Sports",
+      "country": "INT"
+    },
+    {
+      "id": "ten-sports-hd-93",
+      "name": "TEN SPORTS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/93.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/ten-sports.png",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "satar-sports-hindi-1-hd-152",
+      "name": "SATAR SPORTS HINDI 1 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/152.ts",
+      "logoUrl": "https://cdn.jsdelivr.net/gh/kratos877/picx-images-hosting@master/20231211/image-Content-60-j5fdr6a0-m1.4pi4jxp1lme0.webp",
+      "category": "Sports",
+      "country": "IN"
+    },
+    {
+      "id": "discovery-hd-109",
+      "name": "DISCOVERY HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/109.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/discovery.png",
+      "category": "Infotainment",
+      "country": "INT"
+    },
+    {
+      "id": "discovery-117",
+      "name": "Discovery",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_sd/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/discovery.png",
+      "category": "Infotainment",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "nat-geo-hd-110",
+      "name": "NAT GEO HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/110.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/nat-geo-tv.png",
+      "category": "Infotainment",
+      "country": "INT"
+    },
+    {
+      "id": "nat-geo-wild-hd-111",
+      "name": "NAT GEO WILD HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/111.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSikkNQdjDVmfZvF76bbxF6dNxL0ulCdOBS3KAijSPQWw&s=10",
+      "category": "Infotainment",
+      "country": "INT"
+    },
+    {
+      "id": "animal-planet-hd-112",
+      "name": "ANIMAL PLANET HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/112.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/animal-planet-hd-world.png",
+      "category": "Infotainment",
+      "country": "INT"
+    },
+    {
+      "id": "sony-bbc-earth-hd-127",
+      "name": "SONY BBC EARTH HD VIP",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/sonybbc_earth_hd/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sony-bbc-earth-hd.png",
+      "category": "Infotainment",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "travel-xp-hd-114",
+      "name": "TRAVEL  XP HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/114.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/travelxp-hd-hindi.png",
+      "category": "Infotainment",
+      "country": "IN"
+    },
+    {
+      "id": "history-tv18-hd-115",
+      "name": "HISTORY TV18 HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/115.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrZN8UlP_2ElRJqJX6Ju9LMOG_bt95WiIMG6uVdM3LTOMrYdqKEii2rmrqYy_cxhGqqyy2G47Q2dvAXkjNj88vfV43_2AKRL3iFbxpk9sBNA&s=10",
+      "category": "Infotainment",
+      "country": "IN"
+    },
+    {
+      "id": "tlc-hd-125",
+      "name": "TLC HD",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/tlc_hd/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/tlc-hindi.png",
+      "category": "Infotainment",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "discovery-science-117",
+      "name": "DISCOVERY SCIENCE",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/117.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/discovery-science.png",
+      "category": "Infotainment",
+      "country": "INT"
+    },
+    {
+      "id": "cartoon-network-hd",
+      "name": "Cartoon Network HD",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_hd/playlist.m3u8",
+      "logoUrl": "https://images.toffeelive.com/images/program/26942/logo/240x240/mobile_logo_443429001678950505.png",
+      "category": "Kids",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "nick-tv-hd-119",
+      "name": "NICK TV HD+",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/119.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/nick-hindi.png",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "disney-int-hd-120",
+      "name": "DISNEY INT. HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/120.ts",
+      "logoUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/DIHDlogo.png",
+      "category": "Kids",
+      "country": "INT"
+    },
+    {
+      "id": "cartoon-network-70",
+      "name": "Cartoon Network",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/cartoon_network_sd/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/cartoon-network-hindi.png",
+      "category": "Kids",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "nick-sd-122",
+      "name": "NICK SD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/122.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/nick-hindi.png",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "sonic-123",
+      "name": "SONIC",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/123.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sonic-bangla.png",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "pogo-68",
+      "name": "Pogo",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/pogo_sd/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/pogo-hindi.png",
+      "category": "Kids",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "nickjunior-125",
+      "name": "NICKJUNIOR",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/125.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQT2o_9lCflfMMNYs2QVdKVtdxn-4bvS9JRLAsE7XEVUw&s=10",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "hangama-sd-126",
+      "name": "HANGAMA SD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/126.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTIFP63-xpmAbHAteQeLdQT7vKNgkeVfM4OS320z84L_Q&s=10",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "discovery-kids-66",
+      "name": "Discovery Kids",
+      "streamUrl": "https://bldcmprod-cdn.toffeelive.com/cdn/live/discovery_kids/playlist.m3u8",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/discovery-kids-2.png",
+      "category": "Kids",
+      "country": "BD",
+      "userAgent": "Mozilla/5.0 (Linux; Android 9; Redmi S2 Build/PKQ1.181203.001) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.7049.79 Mobile Safari/537.36",
+      "cookie": "Edge-Cache-Cookie=URLPrefix=aHR0cHM6Ly9ibGRjbXByb2QtY2RuLnRvZmZlZWxpdmUuY29t:Expires=1787408992:KeyName=prod_linear:Signature=f-AfJVW9ddW14CZE6qcym784dFbdi1rY52RmgiKZkNmOWNpgnGfUjq7O2X6vMHkolM0hDUDviXI1ObISKMd2Dw"
+    },
+    {
+      "id": "disney-channels-128",
+      "name": "DISNEY CHANNELS",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/128.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvqN2lumAN-4yyafEiWKcyv2cZkXtzzS03Mew849xELA&s=10",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "duseny-junior-129",
+      "name": "DUSENY JUNIOR",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/129.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdAGFnMevb9rYDl2OdNTuaehqxW2Ol5zRT5SKAM0v9yaQfA7HlQaJqDWDu&s=10",
+      "category": "Kids",
+      "country": "IN"
+    },
+    {
+      "id": "sony-pix-hd-130",
+      "name": "SONY PIX HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/130.ts",
+      "logoUrl": "https://sonypicturesnetworks.com/images/logos/PIX%20HD_WHITE.png",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "and-flix-hd-131",
+      "name": "& FLIX HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/131.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/flix-hd.jpg",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "axn-hd-132",
+      "name": "AXN HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/132.ts",
+      "logoUrl": "https://static.wikia.nocookie.net/logo-timeline/images/b/b2/AXN_%282015%29.jpg/revision/latest/scale-to-width-down/985?cb=20230508093836",
+      "category": "English Movie",
+      "country": "INT"
+    },
+    {
+      "id": "colors-infinity-hd-133",
+      "name": "COLORS INFINITY HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/133.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/colors-infinity-hd.png",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "star-movies-hd-134",
+      "name": "STAR MOVIES HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/134.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/star-movies.png",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "star-movies-sel-hd-135",
+      "name": "STAR MOVIES SEL HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/135.ts",
+      "logoUrl": "https://static.epg.best/in/StarMoviesSelect.in.png",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "mn-plus-hd-136",
+      "name": "MN+ HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/136.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqNoDdpEgpkZlEwY9wzjwS21Jyo2ECN6Y9tzvFbFiHRVGHpgfZvlAJn0M&s=10",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "movies-now-hd-137",
+      "name": "MOVIES NOW HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/137.ts",
+      "logoUrl": "https://raw.githubusercontent.com/TeraBap247/Personal/refs/heads/main/images%20(1).jpeg",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "zee-cafe-hd-138",
+      "name": "ZEE CAFE HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/138.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/zee-cafe-hd.png",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "and-prive-hd-139",
+      "name": "& PRIVE HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/139.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyG3wX4JRp2zXLfvxWlYdkiCjUZKmXiuXvHVKPx793FPbQf-Za6ux7qPsK&s=10",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "hbo-hd-141",
+      "name": "HBO HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/141.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb8cIY-Y6n-NYPvEiUMJ0-pVRdhkVLoErVaEQkBRm2n_3f_WIGJziUb-ep&s=10",
+      "category": "English Movie",
+      "country": "INT"
+    },
+    {
+      "id": "hbo-hits-hd-142",
+      "name": "HBO HITS HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/142.ts",
+      "logoUrl": "https://iili.io/Jmo90qG.png",
+      "category": "English Movie",
+      "country": "INT"
+    },
+    {
+      "id": "romedy-now-143",
+      "name": "ROMEDY NOW",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/143.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQBFaV8puk64l7KiunzOCSIXp45Rf4AiPrAy9PzJIu-Q5PmeU-f86qD1M&s",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "mnx-144",
+      "name": "MNX",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/144.ts",
+      "logoUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1EUR617BXrx2G811MKmiWHgXACMeF7asg5K2_l1IEWhmLkh8Us4ozSNaj&s=10",
+      "category": "English Movie",
+      "country": "IN"
+    },
+    {
+      "id": "b4u-music-140",
+      "name": "B4U MUSIC",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/140.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/b4u-music.png",
+      "category": "Music",
+      "country": "IN"
+    },
+    {
+      "id": "sangeet-bangla-145",
+      "name": "SANGEET BANGLA",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/145.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/sangeet-bangla.png",
+      "category": "Music",
+      "country": "IN"
+    },
+    {
+      "id": "9xm-146",
+      "name": "9XM",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/146.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/9xm.png",
+      "category": "Music",
+      "country": "IN"
+    },
+    {
+      "id": "mastiii-147",
+      "name": "MASTIII",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/147.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/mastiii.png",
+      "category": "Music",
+      "country": "IN"
+    },
+    {
+      "id": "mtv-india-hd-148",
+      "name": "MTV INDIA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/148.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/mtv-india.png",
+      "category": "Music",
+      "country": "IN"
+    },
+    {
+      "id": "peace-tv-bangla-hd-149",
+      "name": "PEACE TV BANGLA HD",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/149.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/peace-tv-bangla.png",
+      "category": "Islamic",
+      "country": "INT"
+    },
+    {
+      "id": "saudi-quran-150",
+      "name": "SAUDI QURAN",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/150.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/makkah-live-quran-tv.png",
+      "category": "Islamic",
+      "country": "SA"
+    },
+    {
+      "id": "saudi-sunnah-151",
+      "name": "SAUDI SUNNAH",
+      "streamUrl": "http://172.21.22.23:8080/live/24212366/66236233/151.ts",
+      "logoUrl": "https://otapp.store/uploads/tv_image/sm/madina-live-tv-sunnah-tv.png",
+      "category": "Islamic",
+      "country": "SA"
+    }
+  ]
+}
