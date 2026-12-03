@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "unlock_hours": 02.0,
+  "unlock_hours": 2.0,
   "grace_plays": 2,
   "ad_url": "https://asiafilm.org/4/2b5da52f3b532e1664c98f064d4100b1",
   "vast_enabled": false
