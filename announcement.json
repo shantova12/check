@@ -1,5 +1,5 @@
 { 
-  "enabled": true, 
+  "enabled": false, 
   "style": "both", 
   "level": "warning", 
   "title": "Maintenance today / আজ মেইনটেনেন্স চলছে", 
