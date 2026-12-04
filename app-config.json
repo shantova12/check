@@ -8,9 +8,9 @@
   "backends": [
     "https://raw.githubusercontent.com"
   ],
-  "worker": "https://raw.githubusercontent.com",
+  "worker": "https://www.livexo.fun/api/public/tonight-events?fresh=true",
   "workers": [
-    "https://edge.hamyra.xyz"
+    "https://www.livexo.fun/api/public/tonight-events?fresh=true"
   ],
   "updated": "2026-11-13",
   "_note_2026-11-13": "Worker moved to our own custom domain edge.hamyra.xyz (zone hamyra.xyz) so a Cloudflare WAF rule can drop abusive callers BEFORE the Worker runs (two third-party Workers were costing ~2.3M invocations/day via the public workers.dev URL). Pinned to ONE entry on purpose: AppConfig's worker failover is one-way/sticky, and rotating to workers.dev would undo the move. The old workers.dev URL stays alive for old app builds + the old-account proxy."
